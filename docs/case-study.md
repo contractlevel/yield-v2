@@ -2,6 +2,8 @@
 
 Engineering a crosschain yield protocol with Chainlink
 
+> Paste the [raw Markdown URL](https://raw.githubusercontent.com/contractlevel/yield-v2/refs/heads/main/docs/case-study.md) to your agent to read or ask questions about this case study.
+
 ## Introduction
 
 Yieldcoin is an automated, crosschain yield optimizer that uses Chainlink CRE & CCIP to position an underlying asset across chains and lending protocols. It started as a project for Chainlink's Chromion hackathon on 30 May 2025, [won the grand prize](https://chain.link/blog/announcing-the-chainlink-chromion-hackathon-winners#chainlink-grand-prize-dollar35000), and went live as a production system on 14 October 2026.
@@ -17,6 +19,8 @@ The core smart contract logic has been property tested, formally verified, and e
 _Note: Prior Yieldcoin articles discussing technical implementations that differ to this should be considered stale, ie Yieldcoin does NOT currently implement Chainlink ACE or performance fees._
 
 ## Contents
+
+For an overview of the architecture and production results, start with Parts I and IV. Parts II and III cover the crosschain state machine and security engineering in detail. Part V covers lessons, future work, and Contract Level services.
 
 1. [Part I: System Design](#part-i-system-design)
    - [Prototype Redesign](#prototype-redesign)
